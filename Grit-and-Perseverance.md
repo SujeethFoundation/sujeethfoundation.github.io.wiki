@@ -1,13 +1,5 @@
 ## [Order "Grit"](https://portal.sujeeth.org/books/)
 
----
-layout: post
-title: "Grit: The Power of Passion and Perseverance"
-author: Angela Duckworth
-date: 2016-05-03
-categories: [Book Review, Psychology, Self-Help]
----
-
 ### Grit: The Power of Passion and Perseverance
 
 **Author:** Angela Duckworth  
