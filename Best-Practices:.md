@@ -8,3 +8,9 @@ The best mentors:
 The Career Circle Program offers a comprehensive framework for students to develop the skills and mindset necessary for success in their job search. Throughout each week, students will gain hands-on experience and valuable insights to help them navigate the complexities of entering the workforce.
 
 ---
+
+## Frequently Asked Questions
+- [FAQ for Mentors]
+- [FAQ for Students]
+
+---
