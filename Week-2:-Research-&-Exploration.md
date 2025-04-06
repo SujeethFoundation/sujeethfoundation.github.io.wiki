@@ -75,3 +75,5 @@ Connecting with hiring managers is crucial for landing a job, as it involves kno
 
 - [[Week 3: Resume & Preparation]] - We explore how to use the Golden Circle to communicate to hiring managers via your resume and LinkedIn profile.
 - Complete the Digital Networking Strategies course on LinkedIn
+- [Pulse Survey](https://go.sujeeth.org/pulse)
+
