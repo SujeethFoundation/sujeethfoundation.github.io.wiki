@@ -1,10 +1,5 @@
 [Link to Sway](https://sway.cloud.microsoft/PzxsrWjSmfNb90nx?ref=Link&loc=mysways)
 
----
-layout: post
-title: "Accessibility View: Week 2 Research and Exploration"
----
-
 ## Week 2 Agenda
 
 - **Group Reflection (10 minutes)**
