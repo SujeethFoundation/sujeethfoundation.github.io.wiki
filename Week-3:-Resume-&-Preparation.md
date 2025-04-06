@@ -58,3 +58,5 @@ The "Build a LinkedIn Profile" video is essential because it highlights the role
 
 - [[Week 4: Networking]] - The best networkers focus on establishing genuine relationships based on mutual contribution.
 - Get a free copy of Work Out Loud by John Stepper - https://portal.sujeeth.org
+- [Pulse Survey](https://go.sujeeth.org/pulse)
+
