@@ -1,18 +1,5 @@
 [Link to Recording](https://sujeeth-my.sharepoint.com/:v:/g/personal/avisuj_sujeeth_org/EUsudTGsa09FkD9OeviBbhIBwloJn8FpSoZw7oH_rChlnQ?e=weDl9u)
 
----
-title: MU Grit Circle J Transcript
----
-
-## Transcript
-
-Sure, here's the formatted transcript in Jekyll:
-
-```markdown
----
-title: MU Grit Circle J Transcript
----
-
 ## Transcript
 
 Meeting Summary
