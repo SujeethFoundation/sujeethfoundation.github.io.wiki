@@ -1,10 +1,5 @@
 ## [Order "Working Out Loud"](https://portal.sujeeth.org/books/)
 
----
-layout: page
-title: "Working Out Loud by John Stepper"
----
-
 ## Introduction
 
 **Working Out Loud** is a method developed by John Stepper that aims to help individuals build meaningful connections, improve their careers, and lead more fulfilling lives. The approach is based on principles of generosity, visibility, and purposeful networking.
