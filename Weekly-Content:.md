@@ -58,7 +58,7 @@ In Week 4, the goal is to encourage students to start networking actively. We in
 
 ---
 
-### [[Week 5: Job Applications & Interviews]]
+### [[Week 5: Applications & Interviews]]
 
 **Objective**: Refine your job search strategy and improve interview storytelling techniques.
 
