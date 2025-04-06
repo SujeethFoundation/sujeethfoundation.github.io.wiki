@@ -81,6 +81,6 @@ The video "Lean Startup Book Summary" introduces the core concepts of the Lean S
 
 ### What's Next
 
-- Week [[6 Follow-Up & Negotiations]] - We explore how to use follow-up to continue to build genuine relationships.
+- [[Week 6: Follow-Up & Negotiations]] - We explore how to use follow-up to continue to build genuine relationships.
 - Get a free copy of “Thank You For Feedback”: https//portal.sujeeth.org
 - [Pulse Survey](https://go.sujeeth.org/pulse)
