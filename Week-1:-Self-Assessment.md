@@ -63,6 +63,5 @@ The Coat of Arms exercise is designed to help you reflect on the sum of your pas
 
 ### What's Next?
 
-- **Week 2: Research and Exploration** - we focus on identifying target companies and jobs.
+- **[[Week 2: Research and Exploration]]** - we focus on identifying target companies and jobs.
 - **Go Deeper:** Post your coat of arms in your LinkedIn Cohort Group.
-- **Pulse Survey:** [https://forms.office.com/r/Kddwzp0npE](https://forms.office.com/r/Kddwzp0ate and share interactive reports, presentations, personal stories, and more.*
