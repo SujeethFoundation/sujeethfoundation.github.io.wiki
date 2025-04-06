@@ -10,7 +10,7 @@ The Career Circle Program offers a comprehensive framework for students to devel
 ---
 
 ## Frequently Asked Questions
-- [FAQ for Mentors]
-- [FAQ for Students]
+- [[FAQ for Mentors]]
+- [[FAQ for Students]]
 
 ---
