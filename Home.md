@@ -12,4 +12,4 @@ The Career Circle Program empowers students to take ownership of their career jo
 - [[Weekly Content:]] Detailed breakdown of each week's objectives, agenda, and resources.
 - [[Additional Resources:]] Templates, videos, articles, and more.
 - [Discussion Board:](https://github.com/SujeethFoundation/sujeethfoundation.github.io/discussions) Support and Best Practice Sharing.
-- [[LinkedIn Cohorts:]] Links to previous LinkedIn Career Circle Cohorts.
+- [[University Circles Directory:]] Directory of LinkedIn Groups and weekly session recordings.
