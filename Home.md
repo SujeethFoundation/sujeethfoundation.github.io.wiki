@@ -11,3 +11,5 @@ The Career Circle Program empowers students to take ownership of their career jo
 - [[Best Practices:]] Guidelines for mentors and strategies for student engagement.
 - [[Weekly Content:]] Detailed breakdown of each week's objectives, agenda, and resources.
 - [[Additional Resources:]] Templates, videos, articles, and more.
+- [[Discussion Board:]] Support and Best Practice Sharing.
+- [[LinkedIn Cohorts:]] Links to previous LinkedIn Career Circle Cohorts.
