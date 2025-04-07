@@ -1,7 +1,7 @@
 # Home
 
 ## Introduction
-Welcome to the Career Circle Program Wiki! This resource is designed to support students and mentors participating in the Career Circle Program, a six-week initiative by the Sujeeth Foundation aimed at bridging the gap between higher education and meaningful employment.
+Welcome to the [Sujeeth Foundation](https://www.sujeeth.org) Career Circle Program Wiki! This resource is designed to support students and mentors participating in the Career Circle Program, a six-week initiative by the Sujeeth Foundation aimed at bridging the gap between higher education and meaningful employment.
 
 ## About the Program
 The Career Circle Program empowers students to take ownership of their career journey through structured mentorship and practical guidance. The program covers self-assessment, research and exploration, resume building, networking, job applications, interviews, follow-up, and negotiations.
