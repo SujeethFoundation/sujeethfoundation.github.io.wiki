@@ -1,7 +1,7 @@
 ## General Program Info
 
 ### Q: What is the Career Circle Program?
-A: It’s a [6-week virtual program](https://www.sujeeth.org/circle) designed to help you grow personally and professionally. Each week, you’ll focus on a different part of the job search process, such as self-assessment, resume building, interviewing, networking, and follow-up strategies.
+A: It’s a 6-week virtual program designed to help you grow personally and professionally. Each week, you’ll focus on a different part of the job search process, such as self-assessment, resume building, interviewing, networking, and follow-up strategies.  Learn more by reviewing the [[Program Overview:]]
 
 ### Q: Who is the program for?
 A: The program is for college students, particularly those exploring internships or their first full-time job. It’s ideal for students who want support in navigating the job market and building their career confidence.
