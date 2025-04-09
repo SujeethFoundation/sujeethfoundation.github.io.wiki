@@ -58,6 +58,9 @@ A: Engage in the discussions, share relevant experiences, ask questions that pro
 ### Q: How do I ensure that the students feel supported throughout the program?
 A: Be consistent and available. Check in with students outside the sessions, offer encouragement, and help them set actionable goals. Show them that you care about their growth, not just the program.
 
+### Q: What are ways I can volunteer for the Sujeeth Foundation?
+A: Being a mentor is the primary that people volunteer with the Foundation.  In addition, there are limited opportunities to manage school relationships, the volunteer community, donor engagement, and the foundation's overall social media strategy.   Reach out to the program facilitators for more information.
+
 ---
 
 ## Still Have Questions?
