@@ -9,6 +9,15 @@ A: Students, especially those starting to explore internships or their first ful
 ### Q: What happens each week?
 A: Each session lasts one hour and includes group discussions, reflection exercises, videos, and practical skills. Each week focuses on a different theme, like self-assessment, job applications, and follow-up strategies.
 
+### Q: Who can volunteer with the Sujeeth Foundation?
+A: Volunteers are professional with 10 years of work experience, have a validated LinkedIn profile, and a commitment to mentorship.  You can apply to volunteer at: https://portal.sujeeth.org/volunteer. 
+
+### Q: How can I donate to the Sujeeth Foundation?
+A: Anyone can donate to the Sujeeth Foundation at the foundations GoFundMe page: https://www.gofundme.com/f/sujeethorg2025
+
+### Q: Who are Sujeeth Foundation Partners?
+A: The Sujeeth Foundation partners with accredited non-profit institutions, colleges, and universities.  You can find out more about partnering with the Sujeeth Foundation at https://www.sujeeth.org/partner.
+
 ---
 
 ## Working with Students
@@ -59,7 +68,7 @@ A: Engage in the discussions, share relevant experiences, ask questions that pro
 A: Be consistent and available. Check in with students outside the sessions, offer encouragement, and help them set actionable goals. Show them that you care about their growth, not just the program.
 
 ### Q: What are ways I can volunteer for the Sujeeth Foundation?
-A: Being a mentor is the primary that people volunteer with the Foundation.  In addition, there are limited opportunities to manage school relationships, the volunteer community, donor engagement, and the foundation's overall social media strategy.   Reach out to the program facilitators for more information.
+A: Being a mentor is the primary that people volunteer with the Foundation.  In addition, there are limited opportunities to manage school relationships, the volunteer community, donor engagement, or the foundation's overall social media strategy.   Reach out to the program facilitators for more information.
 
 ---
 
