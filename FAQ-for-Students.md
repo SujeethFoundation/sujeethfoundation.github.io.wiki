@@ -14,7 +14,7 @@ A: Each session is one hour long and includes group discussions, videos, reflect
 ## Working with Volunteers
 
 ### Q: Who are the volunteers?
-A: Volunteers are experienced professionals who are about 10 years into their careers. They are here to share advice, provide feedback, and help guide you through the program. They want to see you succeed.
+A: Volunteers are experienced professionals who are about 10 years into their careers. They are here to share advice, provide feedback, and help guide you through the program. They want to see you succeed.  You can learn more about them by checking out [spotlight](https://www.sujeeth.org/blog/spotlight).
 
 ### Q: Can I reach out to volunteers outside of the sessions?
 A: Yes! You can connect with volunteers on LinkedIn. Be professional and respectful in your communication, and don't hesitate to ask for advice or insights.
