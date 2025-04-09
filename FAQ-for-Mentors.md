@@ -30,7 +30,7 @@ A: Not at all. It’s about creating a supportive and learning-focused environme
 A: After signing up, you’ll receive Teams links and calendar invites for each session. Make sure to show up on time and engage in the discussions.
 
 ### Q: What if I miss a session?
-A: It’s important to attend as much as possible. If you my miss a session, please submit a [coverage request] so we can try to get you a substitute.  Above all communicate!  Reach out to the program facilitators for updates.
+A: It’s important to attend as much as possible. If you my miss a session, please submit a [coverage request](https://portal.sujeeth.org/circle/coverage) so we can try to get you a substitute.  Above all communicate!  Reach out to the program facilitators for updates.
 
 ### Q: Do I need to prepare anything before the sessions?
 A: Yes! Each week, we’ll provide a list of materials to review before the session, such as videos or reflection questions. This helps you contribute more effectively to the discussion.
