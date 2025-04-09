@@ -33,7 +33,7 @@ A: After signing up, you’ll receive Teams links and calendar invites for each 
 A: It’s important to attend as much as possible. If you my miss a session, please submit a [coverage request](https://portal.sujeeth.org/circle/coverage) so we can try to get you a substitute.  Above all communicate!  Reach out to the program facilitators for updates.
 
 ### Q: Do I need to prepare anything before the sessions?
-A: Yes! Each week, we’ll provide a list of materials to review before the session, such as videos or reflection questions. This helps you contribute more effectively to the discussion.
+A: Yes! All of our material is published and available to review before the session, such as videos or reflection questions. This helps you contribute more effectively to the discussion.  Check out [[Program Overview:]] for more information.
 
 ---
 
