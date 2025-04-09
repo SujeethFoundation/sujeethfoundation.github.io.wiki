@@ -30,10 +30,10 @@ A: No need to impress anyone! The volunteers are here to support you and share t
 A: After signing up, you’ll receive Teams links and calendar invites for each session. Show up on time and participate actively.
 
 ### Q: What if I miss a session?
-A: If you miss a session, it’s okay! Just catch up on the content in your own time and stay active in the LinkedIn group for updates and discussions.  You can check out [[University-Circles-Directory:]] for recorded sessions.
+A: If you miss a session, it’s okay! Just catch up on the content in your own time and stay active in the LinkedIn group for updates and discussions.  You can check out [[University Circles Directory:]] for recorded sessions.
 
 ### Q: Do I need to prepare anything before the sessions?
-A: Each week, we’ll share content, such as videos or reading materials, that will help you engage in the session. Prepare by reviewing this content and reflecting on the discussion questions.
+A: All of our content for each week is published, such as videos or reading materials, that will help you engage in the session. Prepare by reviewing [[Program Overview:]] and reflecting on the discussion questions.
 
 ---
 
