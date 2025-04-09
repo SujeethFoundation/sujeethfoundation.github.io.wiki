@@ -9,6 +9,15 @@ A: The program is for college students, particularly those exploring internships
 ### Q: What happens each week?
 A: Each session is one hour long and includes group discussions, videos, reflection exercises, and practical skills development. Every week focuses on a different theme that builds upon the last, from self-assessment to negotiations.
 
+### Q: Who can volunteer with the Sujeeth Foundation?
+A: Volunteers are professional with 10 years of work experience, have a validated LinkedIn profile, and a commitment to mentorship.  You can find out more at: https://portal.sujeeth.org/volunteer. 
+
+### Q: How can I donate to the Sujeeth Foundation?
+A: Anyone can donate to the Sujeeth Foundation at the foundations GoFundMe page: https://www.gofundme.com/f/sujeethorg2025
+
+### Q: Who are Sujeeth Foundation Partners?
+A: The Sujeeth Foundation partners with accredited non-profit institutions, colleges, and universities.  You can find out more about partnering with the Sujeeth Foundation at https://www.sujeeth.org/partner.
+
 ---
 
 ## Working with Volunteers
