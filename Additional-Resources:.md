@@ -15,7 +15,7 @@ This exercise helps students gain clarity about their strengths and direction. I
 
 ---
 
-### [Video: "Dare to Lead" Brené Brown Interview](https://sujeeth-my.sharepoint.com/:v:/g/personal/avisuj_sujeeth_org/EUfm1vSSIDpDoAR0FhAbRLEBhr4UkOhbG6PqvGnimILd3w?e=0VWnsJ) 
+### [Video: "Dare to Lead" Brené Brown Interview](https://go.sujeeth.org/daretolead) 
 
 **Summary**:  
 In this video, Brené Brown discusses the importance of vulnerability and courage in leadership. She emphasizes that showing vulnerability builds trust, an essential element in forming meaningful relationships and leading effectively.
@@ -28,7 +28,7 @@ This video inspires students to embrace vulnerability in their professional jour
 
 ---
 
-### [Video: How to Find Your Purpose](https://sujeeth-my.sharepoint.com/:v:/g/personal/avisuj_sujeeth_org/EaAeQPGvktZOotqjdHqKQXEBFnN5TQl9srDrOwk7rCZoiw?e=fqrSzB)
+### [Video: How to Find Your Purpose](https://go.sujeeth.org/findpurpose)
 
 **Summary**:  
 This video guides students through the process of identifying their purpose by focusing on passions, skills, and values. It encourages them to connect their personal interests with their professional goals to find a fulfilling career.
@@ -54,7 +54,7 @@ This exercise empowers students to think broadly about their career options and 
 
 ---
 
-### [Video: Connect with Hiring Managers](https://sujeeth-my.sharepoint.com/:v:/g/personal/avisuj_sujeeth_org/EbxhQj4K-7VDoYk4Xvnv9q4B84lhssH67jQtYXOPDVm03Q?e=UfiJQ8)
+### [Video: Connect with Hiring Managers](https://go.sujeeth.org/hiringmanager)
 
 **Summary**:  
 This video offers practical tips on how to network and connect directly with hiring managers. It emphasizes the importance of reaching out, building rapport, and engaging in meaningful conversations to create opportunities.
@@ -67,7 +67,7 @@ The ability to connect with hiring managers is a valuable skill in a competitive
 
 ---
 
-### [Video: The Origin of Why](https://sujeeth-my.sharepoint.com/:v:/g/personal/avisuj_sujeeth_org/EfIkLI930CZAl6KZYh1iWpEBCcQtnM96m0UvisgRor92AQ?e=nHVGUQ)
+### [Video: The Origin of Why](https://go.sujeeth.org/originwhy)
 
 **Summary**:  
 This video discusses Simon Sinek’s "Start with Why" framework, explaining the importance of understanding your core beliefs and values as a leader or professional. It highlights how knowing your "why" provides direction and drives meaningful action.
@@ -80,7 +80,7 @@ This video helps students identify their core purpose, which is crucial for pers
 
 ---
 
-### [Video: Build a Strong Base Resume](https://sujeeth-my.sharepoint.com/:v:/g/personal/avisuj_sujeeth_org/EXkFm9OMccRDma51Yus1k5wBWQipaBE3V2GpEqAcHT6nzQ?e=G1r55a)
+### [Video: Build a Strong Base Resume](https://go.sujeeth.org/baseresume)
 
 **Summary**:  
 This video teaches students how to create a strong base resume, focusing on essential elements like formatting, highlighting achievements, and tailoring the document to specific roles.
@@ -93,7 +93,7 @@ A resume is the cornerstone of a job application. This content helps students pr
 
 ---
 
-### [Video: Build a LinkedIn Profile](https://sujeeth-my.sharepoint.com/:v:/g/personal/avisuj_sujeeth_org/ETnPQnZv0_pDnJwvBLoeZPABCMQWEDeQ_y4eWpAYxfjd8A?e=7EEuAI)
+### [Video: Build a LinkedIn Profile](https://go.sujeeth.org/liprofile)
 
 **Summary**:  
 In this video, students learn how to optimize their LinkedIn profile to enhance their professional presence online. The video covers profile optimization, the importance of a professional headline, and how to use LinkedIn for networking.
@@ -106,7 +106,7 @@ As a vital component of any job search, a strong LinkedIn profile helps students
 
 ---
 
-### [Video: Working Out Loud with John Stepper](https://sujeeth-my.sharepoint.com/:v:/g/personal/avisuj_sujeeth_org/Ecg8Ca6JT6xCn7EBVQcWgZkB060-0k8_IQ3iXHy5fos6ZQ?e=SuJGau)
+### [Video: Working Out Loud with John Stepper](https://go.sujeeth.org/wolinterview)
 
 **Summary**:  
 John Stepper’s concept of “Working Out Loud” encourages professionals to share their work openly and help others achieve their goals. It’s a practice that builds relationships and increases visibility.
@@ -119,7 +119,7 @@ By openly sharing progress and offering support to others, students can build th
 
 ---
 
-### [Video: 10 Ways to Contribute](https://sujeeth-my.sharepoint.com/:v:/g/personal/avisuj_sujeeth_org/EXt0nsgX_rtInef8QMeKw6IB_xnaNKVzoqWUlt49Jt8uIg?e=N23zVK)
+### [Video: 10 Ways to Contribute](https://go.sujeeth.org/wolcontribute)
 
 **Summary**:  
 This video outlines practical ways students can contribute to their professional community. It encourages students to share knowledge, offer support, and engage in activities that build their personal brand.
@@ -145,7 +145,7 @@ This exercise helps students identify individuals who can support their professi
 
 ---
 
-### [Video: Branding Yourself Through Social Media](https://sujeeth-my.sharepoint.com/:v:/g/personal/avisuj_sujeeth_org/ERtkUAYJb91Dopbdbn027PQBvni8XLmgd1anFdQe18jIjg?e=uoLLqa)
+### [Video: Branding Yourself Through Social Media](https://go.sujeeth.org/brand)
 
 **Summary**:  
 This video emphasizes the importance of managing one’s social media presence to build a professional brand. It covers strategies for showcasing expertise, engaging with others, and maintaining a consistent image.
@@ -158,7 +158,7 @@ In today’s digital world, a strong social media brand is essential for network
 
 ---
 
-### [Video: How Many Jobs Should I Apply To?](https://sujeeth-my.sharepoint.com/:v:/g/personal/avisuj_sujeeth_org/ESCvA495XB1HtUZhZyQq7RcBlFRVAXW30NLdLmQ1vAZ0pw?e=mxeicv)
+### [Video: How Many Jobs Should I Apply To?](https://go.sujeeth.org/howmanyjobs)
 
 **Summary**:  
 This video explores the balance between applying to many jobs versus focusing on quality opportunities. It offers guidance on how to streamline the job application process and avoid burnout.
@@ -171,7 +171,7 @@ This content helps students avoid the trap of applying to too many jobs without 
 
 ---
 
-### [Video: Storytelling During the Interview](https://sujeeth-my.sharepoint.com/:v:/g/personal/avisuj_sujeeth_org/ETCiD619oDNEtHwRRGXIOD4B1rMmRfvIqLWBE8m13uCjhA?e=kumZ8i)
+### [Video: Storytelling During the Interview](https://go.sujeeth.org/storytelling)
 
 **Summary**:  
 In this video, students learn the importance of storytelling in interviews. The STAR (Situation, Task, Action, Result) method is introduced to help students structure their responses effectively.
@@ -184,7 +184,7 @@ Storytelling is a key skill in interviews. This video teaches students how to cr
 
 ---
 
-### [Video: The Lean Startup Book Summary](https://sujeeth-my.sharepoint.com/:v:/g/personal/avisuj_sujeeth_org/ESQa5aWTv8RLmVAF0dLqpIQBiNhCSas-vo-uOCH_djQuKQ?e=u2pdhv)
+### [Video: The Lean Startup Book Summary](https://go.sujeeth.org/leanstartup)
 
 **Summary**:  
 This video introduces the principles of the Lean Startup methodology, focusing on how to experiment, learn from failures, and pivot to improve one’s approach.
@@ -197,7 +197,7 @@ This content helps students understand the value of failure as a learning opport
 
 ---
 
-### [Video: Ultimate Guide to Following Up](https://sujeeth-my.sharepoint.com/:v:/g/personal/avisuj_sujeeth_org/Efh0hQMuF3hOkZV_9GC4JIoB2NR7Q9nDTn4CXesL1YjkTQ?e=9As261)
+### [Video: Ultimate Guide to Following Up](https://go.sujeeth.org/followup)
 
 **Summary**:  
 This video teaches students the importance of following up after interviews. It provides practical tips on how to craft follow-up messages that leave a positive impression and reinforce a student’s interest in the role.
@@ -210,7 +210,7 @@ Following up is often overlooked but crucial for making a lasting impression. Th
 
 ---
 
-### [Video: Daniel Pink on the Power of Regret](https://sujeeth-my.sharepoint.com/:v:/g/personal/avisuj_sujeeth_org/EUQ5DUa2r4ZLrbAasT3G0KYBHqe9bdpg0vP40G6la9u2vA?e=YHsDJY)
+### [Video: Daniel Pink on the Power of Regret](https://go.sujeeth.org/regret)
 
 **Summary**:  
 Daniel Pink explores the concept of regret and how it shapes decisions. He explains the four types of regret: foundation, boldness, moral, and connection, and how reflecting on them can guide future choices.
