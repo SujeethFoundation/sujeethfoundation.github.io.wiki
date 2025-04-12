@@ -73,5 +73,5 @@ A: Being a mentor is the primary that people volunteer with the Foundation.  In 
 ---
 
 ## Still Have Questions?
-Feel free to reach out to the program facilitators if you have any questions. We’re here to support you in making the most of your mentoring experience.
+Ask them on the [discussion board](https://github.com/SujeethFoundation/sujeethfoundation.github.io/discussions). We’re here to support you in making the most of your mentoring experience.
 
