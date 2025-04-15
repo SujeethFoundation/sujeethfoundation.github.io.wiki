@@ -83,13 +83,13 @@ This video helps students identify their core purpose, which is crucial for pers
 ### [Video: Build a Strong Base Resume](https://go.sujeeth.org/baseresume)
 
 **Summary**:  
-This video teaches students how to create a strong base resume, focusing on essential elements like formatting, highlighting achievements, and tailoring the document to specific roles.
+This video teaches students how to create a strong base resume, focusing on capturing all an individual's experience allowing them to tailor the document to specific roles through editing.
 
 **Principle**: *Preparation is key to presenting yourself effectively*.  
-A strong, well-crafted resume is the first step in catching a recruiter’s attention and landing interviews.
+Creativity follows a two-step process or brainstorming and editing.  By first completely outlining your experience, you can quickly respond to opportunities that arise through editing. 
 
 **Why Included**:  
-A resume is the cornerstone of a job application. This content helps students present themselves professionally and ensures their resume is aligned with industry expectations.
+It provides a framework for creating a resume and personalizing that is effective at scale.
 
 ---
 
