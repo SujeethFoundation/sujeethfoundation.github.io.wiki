@@ -1,4 +1,4 @@
-[Meeting Recording](https://sujeeth-my.sharepoint.com/:v:/g/personal/avisuj_sujeeth_org/EcSRHnmbbFhBgY-vgaM6HHkB0lG7Jhkp5xSy_7t4DLTTZw?e=elC3fO)
+[Meeting Recording](https://sujeeth.sharepoint.com/:v:/s/circle/EUyWXH5HhItGhS94jKNLvf8BO4WBMm9fU5pdN__6eDyaZg?e=ydWXaZ)
 
 ## Transcript Summary
 
