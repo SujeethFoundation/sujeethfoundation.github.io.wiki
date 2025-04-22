@@ -1,4 +1,4 @@
-[Link to Recording](https://sujeeth-my.sharepoint.com/:v:/g/personal/avisuj_sujeeth_org/EcEejMPwE-BDtOOja2bjWBABUTh5_JH39YyRQTXf4epZgA?e=tSZuf4)
+[Link to Recording](https://sujeeth.sharepoint.com/:v:/s/circle/EWem_t3YOK1Ek4_4rdSH8hoB6A9Gmt14w6GaXuifn24uUQ?e=8Y9IKB)
 
 ## Transcript
 
