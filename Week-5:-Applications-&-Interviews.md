@@ -1,4 +1,4 @@
-[Link to Sway](https://sway.cloud.microsoft/od5AapRHCqI8nAyO)
+[Link to Sway](https://go.sujeeth.org/week5)
 
 ## Week 5 Agenda
 
@@ -17,7 +17,7 @@
 - How do you feel about your progress in the program so far?
 - What support or resources do you need to move forward?
 
-### [How Many Jobs](https://sujeeth-my.sharepoint.com/:v:/g/personal/avisuj_sujeeth_org/ESCvA495XB1HtUZhZyQq7RcBlFRVAXW30NLdLmQ1vAZ0pw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=f8PibS)
+### [How Many Jobs](https://go.sujeeth.org/howmanyjobs)
 
 ####Purpose
 The video "How Many Jobs Should I Apply to When Looking for
@@ -43,7 +43,7 @@ application strategies.
 - How do you decide which jobs to apply to each day?
 - What changes will you make to your job application process based on the video's recommendations?
 
-### [Storytelling During the Interview](https://sujeeth-my.sharepoint.com/:v:/g/personal/avisuj_sujeeth_org/ETCiD619oDNEtHwRRGXIOD4B1rMmRfvIqLWBE8m13uCjhA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=RVXcbq)
+### [Storytelling During the Interview](https://go.sujeeth.org/storytelling)
 
 #### Purpose
 The video "Storytelling During the Interview" addresses the
@@ -67,7 +67,7 @@ improving job application and interview strategies.
 - What strategies can you use to make your stories more engaging and memorable?
 - How can storytelling help you highlight your strengths and achievements?
 
-### [The Lean Startup Book Summary](https://sujeeth-my.sharepoint.com/:v:/g/personal/avisuj_sujeeth_org/ESQa5aWTv8RLmVAF0dLqpIQBiNhCSas-vo-uOCH_djQuKQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=3HDNAN)
+### [The Lean Startup Book Summary](https://go.sujeeth.org/leanstartup)
 
 #### Purpose
 
