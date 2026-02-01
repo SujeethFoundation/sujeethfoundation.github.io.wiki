@@ -1,4 +1,4 @@
-[Link to Sway](https://sway.cloud.microsoft/DRldmn7xluDQAvW9?ref=Link&loc=mysways)
+[Link to Sway](https://go.sujeeth.org/week3)
 
 ## Week 3 Agenda
 
@@ -15,7 +15,7 @@
 - When you think about your current resume, what do you feel is missing or could be improved to better reflect your fit for your target jobs?
 - What do you want to get out of this week?
 
-### [The Origin of Why](https://sujeeth-my.sharepoint.com/:v:/g/personal/avisuj_sujeeth_org/EfIkLI930CZAl6KZYh1iWpEBqcw8CCgC0IBl_4CajO5law?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=zrbMNt)
+### [The Origin of Why](https://go.sujeeth.org/originwhy)
 
 #### Purpose
 The "Origin of Why" video is crucial because it highlights the importance of structuring convincing arguments by explaining why, how, and then what. This approach is mirrored in writing, where starting with a thesis is essential, and in executive communication, where the bottom line is presented upfront. Simon Sinek, in his book "Start with Why," elaborates on this communication framework, emphasizing the significance of beginning with why. This video is particularly relevant for resume building, as it addresses a common pitfall: focusing solely on past achievements (the what) without conveying the reasons behind wanting a job (the why) and what makes one unique (the how). Understanding and applying this framework can significantly enhance the effectiveness of resumes and job applications, making candidates stand out to potential employers.
@@ -27,7 +27,7 @@ The "Origin of Why" video is crucial because it highlights the importance of str
 - Can you think of an example from your own experience where knowing your "Why" would have made you stand out more to a potential employer?
 - How can you incorporate Sinek’s idea of starting with "Why" into your networking and interview strategies?
 
-### [Build a Strong Base Resume](https://sujeeth-my.sharepoint.com/:v:/g/personal/avisuj_sujeeth_org/EXkFm9OMccRDma51Yus1k5wBGpoj58E7Ain_9Bei1kDMrQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=qcfYdK)
+### [Build a Strong Base Resume](https://go.sujeeth.org/baseresume)
 
 #### Purpose
 
@@ -40,7 +40,7 @@ The "Build a Strong Base Resume" video is essential because it addresses the com
 - How do you plan to organize and maintain your Base Resume so it remains an effective tool throughout your job search?
 - What challenges do you anticipate in building or updating your Base Resume? How do you plan to overcome them?
 
-### [Build a LinkedIn Profile](https://sujeeth-my.sharepoint.com/:v:/g/personal/avisuj_sujeeth_org/ETnPQnZv0_pDnJwvBLoeZPABIyEQs3elofFxWfq0DDeGvA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=zAs6uq)
+### [Build a LinkedIn Profile](https://go.sujeeth.org/liprofile)
 
 #### Purpose
 
