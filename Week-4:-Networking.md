@@ -83,6 +83,6 @@ The "Building Brand" video encourages you to thoughtfully consider the personal 
 
 ### What's Next
 
-- [[Week 5: Research & Exploration]] - We discuss the importance of having a system to monitor progress.
+- [[Week 5: Applications & Interviews]] - We discuss the importance of having a system to monitor progress.
 - Get a free copy of Work Out Loud by John Stepper - https://portal.sujeth.org
 - [Pulse Survey](https://go.sujeeth.org/pulse)
