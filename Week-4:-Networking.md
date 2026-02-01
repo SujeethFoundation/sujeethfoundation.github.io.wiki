@@ -1,4 +1,4 @@
-[Link to Sway](https://sway.cloud.microsoft/qMBoyrKw83qTLRJd?ref=Link&loc=mysways)
+[Link to Sway](https://go.sujeeth.org/week4)
 
 ## Week 4 Agenda
 
@@ -17,7 +17,7 @@
 - What strategies have you found effective in building professional relationships?
 - What do you want to get out of this week?
 
-### [Working Out Loud with John Stepper](https://sujeeth-my.sharepoint.com/:v:/g/personal/avisuj_sujeeth_org/Ecg8Ca6JT6xCn7EBVQcWgZkB060-0k8_IQ3iXHy5fos6ZQ?e=z7nFUF&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
+### [Working Out Loud with John Stepper](https://go.sujeeth.org/wolinterview)
 
 #### Purpose
 The "Working Out Loud" video introduces a powerful concept aimed at building meaningful relationships by helping others achieve their goals or explore new topics. This approach involves actively engaging with what others share in online communities or contributing relevant updates about your own projects. The video serves as a promotional piece for a "Work Out Loud Circle," a group that regularly meets to practice identifying key connections and taking concrete steps to foster these relationships. Within the context of the Career Circle Program, this concept can be applied by setting networking goals at the end of each session and sharing progress at the beginning of the next. While the video provides an overview, the true value lies in the concept itself, which is more thoroughly explained in John Stepper's book, available for free from the foundation. This practice not only enhances networking skills but also aligns with the program's overall goal of establishing genuine, mutually beneficial professional relationships.
@@ -29,7 +29,7 @@ The "Working Out Loud" video introduces a powerful concept aimed at building mea
 - How can Working Out Loud help you build stronger professional relationships?
 - What challenges might you face when trying to Work Out Loud, and how can you overcome them?
 
-### [10 Ways to Contribute](https://sujeeth-my.sharepoint.com/:v:/g/personal/avisuj_sujeeth_org/EXt0nsgX_rtInef8QMeKw6IB_xnaNKVzoqWUlt49Jt8uIg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=8Uk1nw)
+### [10 Ways to Contribute](https://go.sujeeth.org/wolcontribute)
 
 1. Offer recognition or attention
 2. Show appreciation
@@ -71,7 +71,7 @@ The "ChatGPT Follow Leaders" exercise emphasizes the importance of adding value 
 - What strategies will you use to approach and engage with these thought leaders?
 - What challenges might you face when trying to connect with these thought leaders, and how can you overcome them?
 
-### [Branding Yourself Through Social Media](https://sujeeth-my.sharepoint.com/:v:/g/personal/avisuj_sujeeth_org/ERtkUAYJb91Dopbdbn027PQBvni8XLmgd1anFdQe18jIjg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=ihLsm1)
+### [Branding Yourself Through Social Media](https://go.sujeeth.org/brand)
 
 The "Building Brand" video encourages you to thoughtfully consider the personal brand you want to establish and how your posts can support this image. It emphasizes the importance of sharing content that positions you as an expert in your field. By consistently posting relevant and insightful information, you can enhance your professional reputation. Additionally, sharing content from industry leaders, such as those identified in the ChatGPT exercise, can further solidify your expertise and credibility. This approach not only helps you build a strong personal brand but also aligns with the overall session's goal of effective networking and professional growth.
 
