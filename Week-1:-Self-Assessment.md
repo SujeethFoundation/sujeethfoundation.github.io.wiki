@@ -16,7 +16,7 @@
 
 ### Dare to Lead Brene Brown Interview
 
-[Watch the interview](https://sujeeth-my.sharepoint.com/:v:/g/personal/avisuj_sujeeth_org/EUfm1vSSIDpDoAR0FhAbRLEBCqfUAOZD7z6EBaYG2-v7hg) 
+[Watch the interview](https://go.sujeeth.org/daretolead) 
 
 #### Purpose
 The Dare to Lead interview with Brené Brown challenges the
