@@ -1,4 +1,4 @@
-[Link to Sway](https://sway.cloud.microsoft/kepypoEuftS0WnYy)
+[Link to Sway](https://go.sujeeth.org/week1)
 
 ## Agenda
 
