@@ -1,4 +1,4 @@
-[Link to Sway](https://sway.cloud.microsoft/fDfKmMJai2dnuwDb?ref=Link&loc=mysways)
+[Link to Sway](https://go.sujeeth.org/week6)
 ## Week 6 Agenda
 
 - **Group Reflection (10 minutes)**
@@ -14,7 +14,7 @@
 - What strategies have you found effective in building genuine relationships during your job search?
 - What are your top priorities when considering new job opportunities?
 
-### [Ultimate Guide to Following Up](https://sujeeth-my.sharepoint.com/:v:/g/personal/avisuj_sujeeth_org/Efh0hQMuF3hOkZV_9GC4JIoB2NR7Q9nDTn4CXesL1YjkTQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=yehW41)
+### [Ultimate Guide to Following Up](https://go.sujeeth.org/followup)
 
 #### Purpose
 
@@ -27,7 +27,7 @@ The Ultimate Guide to Following Up video emphasizes the critical timing and stra
 - What aspects of your follow-up process do you think need improvement?
 - What feedback have you received from employers about your follow-up efforts, and how can you use that to refine your approach?
 
-### [The Power of Regret](https://sujeeth-my.sharepoint.com/:v:/g/personal/avisuj_sujeeth_org/EUQ5DUa2r4ZLrbAasT3G0KYBHqe9bdpg0vP40G6la9u2vA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=TxINgm)
+### [The Power of Regret](https://go.sujeeth.org/regret)
 
 #### Categories of regret:
 1. Foundation Regrets: Failures in responsibility and prudence.
