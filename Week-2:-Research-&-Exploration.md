@@ -1,4 +1,4 @@
-[Link to Sway](https://sway.cloud.microsoft/PzxsrWjSmfNb90nx?ref=Link&loc=mysways)
+[Link to Sway](https://go.sujeeth.org/week2)
 
 ## Week 2 Agenda
 
@@ -15,7 +15,7 @@
 - Has your understanding of your career path changed since we started these discussions? How so?
 - What do you want to get out of this week?
 
-### [How to Find Your Purpose](https://sujeeth-my.sharepoint.com/:v:/g/personal/avisuj_sujeeth_org/EaAeQPGvktZOotqjdHqKQXEBsVljoFTZ0CnV_60xhGKViw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=mWdUiG)
+### [How to Find Your Purpose](https://go.sujeeth.org/findpurpose)
 
 #### Purpose
 Introducing the concept of Ikigai helps students explore various
@@ -58,7 +58,7 @@ One of the biggest challenges in career planning is the lack of information. Oft
 - How did ChatGPT help you think differently about your job search or career exploration?
 - What is one new piece of information you gained from the exercise that you can apply to your job search or networking?
 
-### [Connecting With Hiring Managers](https://sujeeth-my.sharepoint.com/:v:/g/personal/avisuj_sujeeth_org/EbxhQj4K-7VDoYk4Xvnv9q4B84lhssH67jQtYXOPDVm03Q?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=0Lslnt)
+### [Connecting With Hiring Managers](https://go.sujeeth.org/hiringmanager)
 
 #### Purpose
 
