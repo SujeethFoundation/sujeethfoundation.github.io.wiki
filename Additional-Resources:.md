@@ -129,6 +129,7 @@ Use research to make one genuine contribution. Choose someone whose work interes
 
 **Why include**:
 Week 4 focuses on building real professional relationships through curiosity, contribution, and Working Out Loud. The demo makes those ideas concrete by showing how research can help students start more relevant conversations.
+
 ---
 
 ### Exercise: ChatGPT Follow Leaders
