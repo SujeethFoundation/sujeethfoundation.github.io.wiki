@@ -119,17 +119,16 @@ By openly sharing progress and offering support to others, students can build th
 
 ---
 
-### [Video: 10 Ways to Contribute](https://go.sujeeth.org/wolcontribute)
+### [YouSpot Demo: Build Meaningful Professional Connections Through Research and Personalized Outreach](https://go.sujeeth.org/youspot)
 
-**Summary**:  
-This video outlines practical ways students can contribute to their professional community. It encourages students to share knowledge, offer support, and engage in activities that build their personal brand.
+**Summary**:
+The YouSpot demo shows how to research people and their work before reaching out. YouSpot can surface posts on topics you care about, show when an author is already in your network, and gather context about their work and company.
 
-**Principle**: *Contributing adds value to both you and others*.  
-The act of contributing not only helps others but also strengthens the student’s professional profile and reputation.
+**Principle**:
+Use research to make one genuine contribution. Choose someone whose work interests you, read a few of their recent posts, and respond with a specific observation, thoughtful question, or useful resource. Personalize any follow-up and send it yourself.
 
-**Why Included**:  
-Contributing to the community is an effective way to grow one’s network and establish a professional reputation. This video empowers students to actively engage and provide value in their networks.
-
+**Why include**:
+Week 4 focuses on building real professional relationships through curiosity, contribution, and Working Out Loud. The demo makes those ideas concrete by showing how research can help students start more relevant conversations.
 ---
 
 ### Exercise: ChatGPT Follow Leaders
