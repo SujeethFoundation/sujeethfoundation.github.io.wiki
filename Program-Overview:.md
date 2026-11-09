@@ -39,6 +39,8 @@ The program incorporates several evidence-based frameworks to enhance career dev
 - **[[Lean Startup Methodology]]**: Viewing the job search as a series of experiments.
 - **[[Power of Appreciation]]**: Recognizing and acknowledging the contributions of others.
 - **[[Learning from Regret]]**: Making braver, more authentic career choices.
+- **[[Permission to Feel]]**: Recognizing that emotions carry useful information and adjusting your next step accordingly.
+- **[[Right Kind of Wrong]]**: Embrace the unknown, learn from missteps, and stay curious as your career evolves.
 
 ## Goals
 The Career Circle Program aims to:
