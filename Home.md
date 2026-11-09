@@ -8,7 +8,7 @@ The Career Circle Program empowers students to take ownership of their career jo
 
 ## Key Sections
 - [[Program Overview:]] Goals and structure of the Career Circle Program.
-- [[FAQ for Mentors]] [[FAQ for Students]] [[FAQ for Partners]] [[FAQ for Donors]]
+- [[FAQ for Mentors]], [[FAQ for Students]], [[FAQ for Partners]], [[FAQ for Donors]]
 - [[Weekly Content:]] Detailed breakdown of each week's objectives, agenda, and resources.
 - [[Additional Resources:]] Templates, videos, articles, and more.
 - [Discussion Board:](https://github.com/SujeethFoundation/sujeethfoundation.github.io/discussions) Support and Best Practice Sharing.
