@@ -2,9 +2,9 @@
 
 ## Week 4 Agenda
 
-- **Group Reflection (20 minutes)**
+- **Group Reflection (10 minutes)**
 - **Working Out Loud with John Stepper (2 minutes)**
-- **10 Ways To Contribute (1 minute)**
+- **YouSpot (1 minute)**
 - **Exercise: ChatGPT Follow Leaders (5 minutes)**
 - **Branding Yourself Through Social Media (5 minutes)**
 - **Group Discussion (20 minutes)**
@@ -29,29 +29,32 @@ The "Working Out Loud" video introduces a powerful concept aimed at building mea
 - How can Working Out Loud help you build stronger professional relationships?
 - What challenges might you face when trying to Work Out Loud, and how can you overcome them?
 
-### [10 Ways to Contribute](https://go.sujeeth.org/wolcontribute)
-
-1. Offer recognition or attention
-2. Show appreciation
-3. Share interesting or useful resources
-4. Ask a question
-5. Answer a question
-6. Introduce people
-7. Offer feedback
-8. Share work in process
-9. Share your experience
-10. Share a unique idea
+### [YouSpot Demo: Build Meaningful Professional Connections Through Research and Personalized Outreach](https://go.sujeeth.org/youspot)
 
 #### Purpose
 
-The "10 Ways to Contribute" video is a brief advertisement that highlights various practical methods for engaging in an online community. It emphasizes that contributions can be simple actions such as liking, reposting, and commenting, which are easy to implement and help build initial connections. The video also covers more advanced contributions like introducing others, providing feedback, and sharing personal experiences. These actions are effective ways to network without directly asking for help, making it easier to establish genuine relationships. This approach aligns with the overall session's goal of fostering meaningful connections and enhancing networking skills.
+Discover YouSpot, a platform designed to help students and professionals build meaningful networks by adding value before asking for anything in return.
+
+In this demo, you'll see how YouSpot helps users identify relevant professional conversations, research the people behind them, and craft thoughtful, personalized replies that stand out.
+
+What you'll see in this demo:
+
+- Discover relevant conversations: Find public posts about topics, industries, and career paths that interest you.
+- Research people and opportunities: Explore professional backgrounds, career experiences, and insights to better understand the person you're engaging with.
+- Personalize your outreach: Use research and context to write relevant, authentic responses that contribute value to the conversation.
+- Build relationships strategically: Learn how to engage with professionals before making requests, helping you develop stronger connections over time.
+
+*The core idea: Don't just ask for opportunities. Start by understanding people, contributing to conversations, and building relationships based on genuine value.*
+
+Learn more about YouSpot: https://youspot.com/
 
 #### Questions
 
-- Which of the 10 ways to contribute do you find most appealing or relevant to your networking goals?
-- What challenges might you face when trying to contribute in these ways, and how can you overcome them?
-- Can you think of additional ways to contribute that were not mentioned in the video?
-- How can contributing in these ways help you build stronger professional relationships and networks?
+- What stood out to you about the way YouSpot approaches networking, and how is it different from simply asking someone for a job, referral, or opportunity?
+- Imagine you want to connect with a professional whose career you admire. What could you do to provide value to that person before asking for their help?
+- How can learning about someone's background, experiences, and interests help you build a more meaningful connection with them?
+- Think of one person in a field you're interested in. What is one specific step you could take this week to
+begin building a genuine professional relationship with them?
 
 ### ChatGPT Follow Leaders
 
