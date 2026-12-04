@@ -7,7 +7,7 @@ Each book has a wiki page that summarizes it and ties it to the program. Read th
  
 | Book | Author | What it gives you | Where you meet it |
 |---|---|---|---|
-| [[Vulnerability and Trust\|Dare to Lead]] | Brené Brown | Vulnerability as part of courage, living by your values, and the seven elements of trust she calls BRAVING | Week 1, where mentors go first and set the tone |
+| [[Dare to Lead]] | Brené Brown | Vulnerability as part of courage, living by your values, and the seven elements of trust she calls BRAVING | Week 1, where mentors go first and set the tone |
 | [[Grit and Perseverance\|Grit]] | Angela Duckworth | Passion plus perseverance over years, and why effort counts twice as much as talent | Throughout |
 | [[Purpose-Driven Approach\|Start With Why]] | Simon Sinek | The Golden Circle: start with why you want the work before you describe what you do | Week 3, resume and LinkedIn |
 | [[Working Out Loud]] | John Stepper | Building relationships by sharing your work and helping others first | Week 4, networking |
