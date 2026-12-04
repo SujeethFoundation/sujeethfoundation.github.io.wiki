@@ -32,7 +32,7 @@ The two paths feed each other. A student who starts with Career Ascent can add a
 | [[Ask the Foundation]] | Students, mentors | Chat button on sujeeth.org that finds agendas, gives feedback on drafts, and plays the hiring manager | Free |
 | Free [[books]] | Registered students | A book request on the portal (portal.sujeeth.org/books) | Free |
 | [[Mentor Handbook]] | Mentors | Three-section online course for people who host a circle | Free |
-| Career Success Stories | Mentors | A short survey about your path. We write an article from it and you approve it before anything is published | Free |
+| [Career Success Stories](https://go.sujeeth.org/story) | Mentors | A short survey about your path. We write an article from it and you approve it before anything is published | Free |
  
 ## Where we are going
  
