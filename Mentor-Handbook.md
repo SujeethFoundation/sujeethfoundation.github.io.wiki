@@ -42,7 +42,7 @@ Each week has a Sway, a page with the video, reflection questions and the week's
 - **Student details:** contact details and survey responses. Read them before week one to prepare, not to quiz anyone. Use contact information for the circle only.
 - **Surveys:** students take an onboarding survey at the start and a feedback survey at the end. Ask for the first in week one and the second in week six.
 - **Missing a session:** submit a coverage request as soon as you know. A substitute isn't guaranteed, so also tell the program facilitators.
-- **Help:** the discussion board, the program facilitators, and Ask the Foundation, which can find agendas and links and suggest questions and exercises.
+- **Help:** the discussion board, the program facilitators, and [[Ask the Foundation]], which can find agendas and links and suggest questions and exercises.
 ## Goals
 The Mentor Handbook aims to:
 - Help new mentors know what each session is supposed to leave behind.
