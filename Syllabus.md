@@ -1,6 +1,6 @@
 The **Career Circle Program** is a 6-week mentorship program designed to help college juniors navigate the job search process. Each week focuses on a specific aspect of career development, offering students the tools and strategies they need to succeed in landing their first job. Mentors provide guidance, share personal experiences, and help students grow both personally and professionally. 
 
-Here’s an overview of the program week by week ([Download Now](https://sujeeth-my.sharepoint.com/:p:/g/personal/avisuj_sujeeth_org/EZ84TmTmxwJMuKYm91IDq4YBFCmjL6MPoCSB1OndvbdDWQ?e=81DUEf)):
+Here’s an overview of the program week by week:
 
 ### [[Week 1: Self-Assessment]]
 
