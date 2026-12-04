@@ -46,7 +46,7 @@ Before you attach a resume or paste anything, remove your home address and any o
 - **No chat button:** Try refreshing the page, or open sujeeth.org in a different browser.
 - **The answer is thin or cut off:** Ask a follow-up, or ask it to read the full page behind a result.
 - **It says it can only help with careers and the Foundation:** Rephrase your question around the career topic you have.
-- **Still stuck:** Email hello@sujeeth.org or see the [[Support](https://www.sujeeth.org/legal/Support/)](https://www.sujeeth.org/legal/Support/) page. Tell us what you asked and what happened, and leave out personal information.
+- **Still stuck:** Email hello@sujeeth.org or see the [Support](https://www.sujeeth.org/legal/Support/) page. Tell us what you asked and what happened, and leave out personal information.
 
 ## Related Pages
 - [[Career Compass]]: the same Foundation knowledge, inside the AI assistant you already use
