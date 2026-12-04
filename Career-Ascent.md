@@ -49,7 +49,7 @@ Students who have done a Career Circle still take Career Ascent separately and c
  
 ## Goals
 Career Ascent aims to:
-- Give students the same job search skills as a Career Circle on their own schedule.
+- Give students the same job search skills as [[Career Circles]] on their own schedule.
 - Reach students when they are actively job hunting, when the material matters most.
 - Leave students with finished work: a resume, a profile, a story, and a follow-up plan.
 Mentors have their own course, the [[Mentor Handbook]]. For current price and enrollment figures, see sujeeth.org.
