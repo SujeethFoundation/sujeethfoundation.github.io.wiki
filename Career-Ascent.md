@@ -35,7 +35,7 @@ Career Ascent has six sections. Each opens with one video, followed by activitie
 ## Key Concepts
 - **[[Working Out Loud]]**: Building professional relationships through generosity and visibility.
 - **[[The Lean Startup]]**: Viewing the job search as a series of experiments.
-- **[[Power of Regret]]**: Making braver, more authentic career choices.
+- **[[The Power of Regret]]**: Making braver, more authentic career choices.
 - **[[Focus on the Good Stuff]]**: Recognizing and acknowledging the contributions of others.
 ## Career Ascent and Career Circles
 | | Career Ascent | Career Circles |
