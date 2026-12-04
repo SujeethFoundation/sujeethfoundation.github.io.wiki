@@ -52,4 +52,4 @@ Before you attach a resume or paste anything, remove your home address and any o
 - [[Career Compass]]: the same Foundation knowledge, inside the AI assistant you already use
 - [[Career Ascent]]
 - [[Mentor Handbook]]
-- [[Foundation Overview]]
+- [[Program Overview]]
