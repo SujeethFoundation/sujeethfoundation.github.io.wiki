@@ -39,7 +39,7 @@ Career Compass searches Foundation resources and returns relevant excerpts for y
  
 Behind the search is the Foundation's ontology, a map of career topics and how they relate. It matches your question to the right topics and only searches approved sites. If your question isn't about careers or the Foundation, Career Compass says so and doesn't guess.
  
-The chat assistant on sujeeth.org, [[Foundation Overview|Ask the Foundation]], runs on it.
+The chat assistant on sujeeth.org, [[Ask the Foundation]], runs on it.
  
 ## What It Is Not
 Career Compass is an educational guide. It is not a job-placement service or an employer screening tool. It does not submit applications, rank candidates, guarantee outcomes, or replace your judgment. An AI assistant can get things wrong or leave out context, so open the source and confirm any requirement with the employer or school.
