@@ -37,7 +37,7 @@ Each week has a Sway, a page with the video, reflection questions and the week's
 - **[[The Lean Startup]]**: When students fear choosing too narrow, reframe a target as an experiment, not a commitment.
 - **[[Working Out Loud]]**: When students dislike networking, start with giving, not asking.
 ## On the Portal
-- **Circle page:** your active circle, Quick Access links, and a short Best Practices list.
+- **[[Circle page]](https://portal.sujeeth.org/circle/):** your active circle, Quick Access links, and a short Best Practices list.
 - **Circle details page:** circle name, partnership, day and time, the Teams link, members, and Shared Notes (the current Sway link plus notes from you and the Foundation team).
 - **Student details:** contact details and survey responses. Read them before week one to prepare, not to quiz anyone. Use contact information for the circle only.
 - **Surveys:** students take an onboarding survey at the start and a feedback survey at the end. Ask for the first in week one and the second in week six.
