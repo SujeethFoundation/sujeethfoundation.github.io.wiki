@@ -39,7 +39,7 @@ Each week has a theme and a result you should see by the end of the hour.
    - Mastering post-interview communication and decision-making.
    - Learning authentic follow-up and negotiation strategies.
    - Students leave with a note to send and a way to learn from a silence or a no.
-For the full agendas, see the [[Syllabus:]].
+For the full agendas, see the [[Syllabus]].
  
 ## Key Concepts
 Each concept comes from a book, and registered students can request a free copy. See [[Books]].
