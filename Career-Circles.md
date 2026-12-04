@@ -44,13 +44,13 @@ For the full agendas, see the [[Syllabus:]].
 ## Key Concepts
 Each concept comes from a book, and registered students can request a free copy. See [[Books]].
  
-- **[[Vulnerability and Trust]]**: Embracing vulnerability to build meaningful connections.
-- **[[Grit and Perseverance]]**: Developing resilience and sustained effort towards long-term goals.
+- **[[Dare to Lead]]**: Embracing vulnerability to build meaningful connections.
+- **[[Grit]]**: Developing resilience and sustained effort towards long-term goals.
 - **[[Mindset]]**: Believing abilities grow with effort, and reading a setback as "not yet."
-- **[[Purpose-Driven Approach]]**: Articulating the purpose behind career aspirations.
+- **[[Start With Why]]**: Articulating the purpose behind career aspirations.
 - **[[Working Out Loud]]**: Building professional relationships through generosity and visibility.
-- **[[Lean Startup Methodology]]**: Viewing the job search as a series of experiments.
-- **[[Power of Appreciation]]**: Recognizing and acknowledging the contributions of others.
+- **[[The Lean Startup]]**: Viewing the job search as a series of experiments.
+- **[[Focus on the Good Stuff]]**: Recognizing and acknowledging the contributions of others.
 - **[[Learning from Regret]]**: Making braver, more authentic career choices.
 - **[[Permission to Feel]]**: Recognizing that emotions carry useful information and adjusting your next step accordingly.
 - **[[Right Kind of Wrong]]**: Embrace the unknown, learn from missteps, and stay curious as your career evolves.
@@ -67,7 +67,7 @@ The Career Circle Program aims to:
 [[Career Ascent]] is a self-paced online course that covers the same ground without a group or a mentor.
  
 ## Related Pages
-- [[Foundation Overview]]
+- [[Program Overview]]
 - [[Mentor Handbook]]
 - [[Career Ascent]]
 - [[Books]]
