@@ -1,5 +1,3 @@
-# Program Overview
- 
 ## Objective
 A Career Circle is a six-week program from the Sujeeth Foundation. One professional mentor meets weekly with a small group of college students to help them move from a degree to a job. Students own their job search. The mentor brings experience and a point of view, and the group practices the skills that get people hired.
  
