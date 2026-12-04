@@ -7,7 +7,7 @@ Welcome to the [Sujeeth Foundation](https://www.sujeeth.org) Career Circle Progr
 The Career Circle Program empowers students to take ownership of their career journey through structured mentorship and practical guidance. The program covers self-assessment, research and exploration, resume building, networking, job applications, interviews, follow-up, and negotiations.
 
 ## Key Sections
-- [[Program Overview:]] Goals and structure of the Career Circle Program.
+- [[Program Overview]]: Goals and structure of the Career Circle Program.
 - [[FAQ for Mentors]], [[FAQ for Students]], [[FAQ for Partners]], [[FAQ for Donors]]
 - [[Syllabus:]] Detailed breakdown of each week's objectives, agenda, and resources.
 - [[Additional Resources:]] Templates, videos, articles, and more.
