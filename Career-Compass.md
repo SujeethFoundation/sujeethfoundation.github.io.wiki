@@ -60,8 +60,8 @@ Career Compass can find a week's agenda and links, suggest reflection questions,
 Agents can find the service in the [well-known AI catalog](https://www.sujeeth.org/.well-known/ai-catalog.json). The full guide is at [sujeeth.org/career-compass](https://www.sujeeth.org/career-compass.md).
  
 ## Related Pages
-- [[Foundation Overview]]
 - [[Program Overview]]
+- [[Career Circles]]
 - [[Career Ascent]]
 - [[Books]]
  
