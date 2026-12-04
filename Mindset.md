@@ -1,4 +1,4 @@
-##[Order "Mindset"](https://portal.sujeeth.org/books/)
+## [Order "Mindset"](https://portal.sujeeth.org/books/)
  
 ## Introduction
 "Mindset: The New Psychology of Success" is a book by Stanford psychologist Carol Dweck. It describes two beliefs people hold about their own abilities and shows how each one shapes how they handle challenges, setbacks, criticism, and the success of others. Dweck's research across school, sports, business, and relationships led her to a simple idea: what you believe about your abilities affects what you do with them.
