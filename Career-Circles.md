@@ -3,7 +3,7 @@
 ## Objective
 A Career Circle is a six-week program from the Sujeeth Foundation. One professional mentor meets weekly with a small group of college students to help them move from a degree to a job. Students own their job search. The mentor brings experience and a point of view, and the group practices the skills that get people hired.
  
-The Foundation's goal is to end underemployment for college graduates. See [[Foundation Overview]] for where the program is going and why.
+The Foundation's goal is to end underemployment for college graduates. See [[Program Overview]] for where the program is going and why.
  
 ## How a Circle Works
 - **Group:** one mentor and up to six students. Actual groups are often smaller.
@@ -51,7 +51,7 @@ Each concept comes from a book, and registered students can request a free copy.
 - **[[Working Out Loud]]**: Building professional relationships through generosity and visibility.
 - **[[The Lean Startup]]**: Viewing the job search as a series of experiments.
 - **[[Focus on the Good Stuff]]**: Recognizing and acknowledging the contributions of others.
-- **[[Learning from Regret]]**: Making braver, more authentic career choices.
+- **[[The Power of Regret]]**: Making braver, more authentic career choices.
 - **[[Permission to Feel]]**: Recognizing that emotions carry useful information and adjusting your next step accordingly.
 - **[[Right Kind of Wrong]]**: Embrace the unknown, learn from missteps, and stay curious as your career evolves.
 ## Surveys
