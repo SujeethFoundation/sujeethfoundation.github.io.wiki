@@ -40,7 +40,7 @@ Ask the Foundation can find a week's agenda and links, suggest two or three refl
 - It is an AI assistant and can be wrong or leave out context. Check the source, and confirm any requirement with the employer or school.
 
 ## Your Privacy
-Before you attach a resume or paste anything, remove your home address and any other sensitive details. Ask the Foundation doesn't need them. Treat what you type the way you would an email to a mentor, and leave out passwords and ID numbers. See the Foundation's [[Privacy Policy](https://www.sujeeth.org/legal/Privacy-Policy/)](https://www.sujeeth.org/legal/Privacy-Policy/) and [[Usage Policy](https://www.sujeeth.org/legal/Usage-Policy/)](https://www.sujeeth.org/legal/Usage-Policy/).
+Before you attach a resume or paste anything, remove your home address and any other sensitive details. Ask the Foundation doesn't need them. Treat what you type the way you would an email to a mentor, and leave out passwords and ID numbers. See the Foundation's [Privacy Policy](https://www.sujeeth.org/legal/Privacy-Policy/) and [Usage Policy](https://www.sujeeth.org/legal/Usage-Policy/).
 
 ## If Something Doesn't Work
 - **No chat button:** Try refreshing the page, or open sujeeth.org in a different browser.
