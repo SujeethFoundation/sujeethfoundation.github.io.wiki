@@ -34,9 +34,9 @@ Career Ascent has six sections. Each opens with one video, followed by activitie
 - **Certificate:** complete 80 percent of the activities and the exit survey to claim a Career Ascent certificate and post it on LinkedIn. The onboarding and exit surveys together show whether the course worked.
 ## Key Concepts
 - **[[Working Out Loud]]**: Building professional relationships through generosity and visibility.
-- **[[Lean Startup Methodology]]**: Viewing the job search as a series of experiments.
-- **[[Learning from Regret]]**: Making braver, more authentic career choices.
-- **[[Power of Appreciation]]**: Recognizing and acknowledging the contributions of others.
+- **[[The Lean Startup]]**: Viewing the job search as a series of experiments.
+- **[[Power of Regret]]**: Making braver, more authentic career choices.
+- **[[Focus on the Good Stuff]]**: Recognizing and acknowledging the contributions of others.
 ## Career Ascent and Career Circles
 | | Career Ascent | Career Circles |
 |---|---|---|
