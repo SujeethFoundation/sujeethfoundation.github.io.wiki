@@ -1,5 +1,3 @@
-# Program Overview
-
 ## Objective
 The Career Circle Program, developed by the Sujeeth Foundation, aims to bridge the gap between higher education and meaningful employment for college students. The program empowers students to take ownership of their career journey through structured mentorship and practical guidance.
 
