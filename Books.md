@@ -25,14 +25,13 @@ Read the pages, and borrow the book from your library if you want more.
  
 ## How to Request a Book
 1. Register on the Sujeeth Foundation Portal.
-2. Go to portal.sujeeth.org/books.
+2. Go to https://portal.sujeeth.org/books.
 3. Pick a book and submit the request.
 ## For Mentors
 Read the book for the week you host, and tell a story from your own life that connects to it. That helps a student more than a summary does. See the [[Mentor Handbook]].
  
 ## Related Pages
 - [[Program Overview]]
-- [[Foundation Overview]]
 - [[Career Ascent]]
 - [[FAQ for Students]]
  
