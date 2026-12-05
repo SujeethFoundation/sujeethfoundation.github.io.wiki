@@ -14,7 +14,7 @@ If you are job hunting now and want to move at your own speed, start with [[Care
 College students, especially those looking for an internship or a first full-time job. You don't need a plan yet. Finding one is the point.
 
 ### Does it cost anything?
-[[Career Ascent]] is a one-time payment, and you keep access to the material afterward. The current price is on the portal. [[Career Circles]] are funded by partner schools and donors, so students don't pay to join. Books, Ask the Foundation, and Career Compass are free.
+[[Career Ascent]] is a one-time payment, and you keep access to the material afterward. The current price is on the portal. [[Career Circles]] are funded by partner schools and donors, so students don't pay to join. [[Books]], [[Ask the Foundation]], and [[Career Compass]] are free.
 
 ### Where do I find everything?
 At the Sujeeth Foundation Portal, https://portal.sujeeth.org. Base Camp is the page that launches [[Career Circles]] and [[Career Ascent]]. The Foundation's wiki and sujeeth.org hold the written material.
