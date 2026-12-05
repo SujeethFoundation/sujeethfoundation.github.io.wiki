@@ -1,69 +1,81 @@
-# Partner FAQ
-
 ## About the partnership
 
-**Who can partner with the Sujeeth Foundation?**  
-The Foundation works with accredited nonprofit institutions, colleges, and universities.
+### Who can partner with the Foundation?
+Accredited nonprofit institutions, colleges, and universities.
 
-**What does the Foundation offer partner institutions?**  
-A structured Career Circle program that brings students together with mentors for career exploration and job search guidance.
+### What does a school get?
+Three things. A [[Career Circles]] program that puts students with volunteer mentors. [[Career Ascent]], a self-paced online course any of your students can take. And the Foundation's free tools: [[Ask the Foundation]], [[Career Compass]], and book requests for registered students.
 
-**How does a partnership get started?**  
-The partner and Foundation form student groups, set a weekly meeting time that works for students and mentors, and introduce mentors to the groups. Contact the Foundation to discuss fit and next steps.
+### Why does the Foundation offer [[Career Ascent]] as well as circles?
+We found that the program is worth the most when a student is actively looking for a job, and that students want a conversation with a working professional. A scheduled cohort can't match every student's pace. [[Career Ascent]] lets a student start when they're ready, and a circle adds the mentor.
 
-**Can a partnership start small and grow?**  
-Yes. A partnership can start with one class and expand to a broader institutional effort.
+### How does a partnership start?
+Contact the Foundation to talk about fit. Then we agree on how students will find the program, recruit mentors, and set a weekly meeting time.
 
-**What does the institution contribute?**  
-Partner institutions help build the program structure, recruit volunteers, and fund Career Circles. The specific arrangement is discussed with the Foundation.
+### Can we start small?
+Yes. We would rather run one thing well and publish the results than grow before we know it works. A partnership can start with a club, a single class, or [[Career Ascent]] alone.
 
-## What students receive
+### What does the school contribute?
+Partners help recruit students and mentors and fund the program. The arrangement is discussed with the Foundation. Current figures are on https://www.sujeeth.org.
 
-**What is the Career Circle program?**  
-A six-week virtual mentorship program focused on students’ personal and professional growth and job search skills.
+### Where has the program run?
+At our partner schools. We publish a report for each partner school and semester at https://topics.sujeeth.org/impact.
 
-**What do students work on?**  
-Topics include self-assessment, resumes and applications, interviews, networking, negotiations, and follow-up strategies. Sessions include guided discussions, videos, reflection, and practical exercises.
+## [[Career Circles]]
 
-**Who is the program designed for?**  
-College students seeking career guidance, particularly those exploring internships or their first full-time job.
+### What is a Career Circle?
+One volunteer mentor and up to six students meet weekly for six weeks. Actual groups are often smaller. Sessions run about an hour on Microsoft Teams. Nothing is graded.
 
-**What is a Career Circle like?**  
-A small group of six students meets weekly with a mentor in a collaborative setting.
+### What do students work on?
+Self-assessment, research and exploration, resume and LinkedIn, networking, applications and interviews, and follow-up and negotiation. Students leave with finished work: a resume, a LinkedIn profile, a story, and a follow-up plan.
 
-**What might students take away?**  
-Students may gain practical job search strategies, career clarity, confidence, and professional connections.
+### How do students find circles?
+Currently through an opt-in club on campus. Students choose to take part. A student whose school has no club is pointed to Career Ascent.
 
-## Time and session logistics
+### What does a session look like?
+The weekly material goes to students ahead of time. The hour is a conversation. Mentors share stories and ask questions. They don't present.
 
-**How often do students meet?**  
-The program runs for six weeks, with weekly sessions. Each circle sets a meeting time that works for students and mentors.
+### Who are the mentors?
+Volunteers with at least 10 years of professional experience, a validated LinkedIn profile, and a commitment to mentorship. They take the Mentor Handbook, a free three-section online course.
 
-**How long is each session?**  
-Each session lasts one hour.
+### What if a mentor misses a session?
+The mentor submits a coverage request and tells the program facilitators. We try to arrange a substitute. We can't guarantee one.
 
-**Are sessions virtual?**  
-Yes. Participants receive meeting links and calendar invitations.
+## [[Career Ascent]]
 
-**Do students need to prepare?**  
-Program materials, such as videos and reflection questions, are available in advance to support session discussions.
+### What is [[Career Ascent]]?
+A self-paced online course covering the same job search skills as a circle, without a group or an assigned mentor. It has six sections with a video and activities in each, and a certificate for students who complete 80 percent of the activities and the exit survey.
 
-**What happens if a mentor can’t attend a session?**  
-The mentor should notify program facilitators and submit a coverage request so the Foundation can try to arrange a substitute.
+### Can any of our students take it?
+Yes, whether or not your school runs a circle. Students pay once and keep access. The current price is on the portal.
 
-## Mentors and student support
+### How is it different from a circle?
+Career Ascent is the student's pace and has no mentor. A circle sets the pace weekly and gives each student a mentor. Students who start with Career Ascent can add a circle later, and students who finish a circle can keep using the course.
 
-**What do mentors do?**  
-Mentors share relevant experience, offer guidance and constructive feedback, and support students’ career development. They are not expected to formally grade or evaluate students.
+### Can our students take [[Career Ascent]] now?
+Yes. [[Career Ascent]] is live, and any student can sign up, whether or not your school is a partner. In Spring 2027, we plan to offer [[Career Ascent]] only, with no circles, to a large group of students at one partner school. We want to see how many finish and what they say at the end. The Fall 2027 plan depends on what Spring teaches us.
 
-**What experience does the Foundation look for in volunteer mentors?**  
-Volunteer mentors should have at least 10 years of professional experience, a validated LinkedIn profile, and a commitment to mentorship.
+## Measuring results
 
-**Can mentors connect with students outside scheduled sessions?**  
-Yes. Mentors are encouraged to connect through LinkedIn or program group discussions and may check in with students outside sessions as appropriate.
+### How do you know whether it works?
+Students complete an onboarding survey at the start and a feedback or exit survey at the end. We use both to decide what to change, and any results we publish come from them.
 
-**How should mentors support students who feel unsure or nervous?**  
-Mentors should be patient and empathetic, offer encouragement, and create a comfortable space for students to share when they are ready.
+### Do you publish results?
+Yes. We publish a report for each partner school and semester. The most recent, Fall 2026, is at https://topics.sujeeth.org/impact, and student testimonials are at https://topics.sujeeth.org/testimonials. For current program numbers, see https://www.sujeeth.org.
 
-**How can an institution learn more or discuss fit?**  
-Contact the Sujeeth Foundation to discuss partnership opportunities and next steps.
+### What did our most recent partner cohort show?
+In Fall 2026, 33 students finished the onboarding survey and 6 (18%) completed the feedback survey. With six responses, treat the results as directional. Attendance on recorded calls fell from 16 or more students in mid-October to 4 in early November. Only 1 of the 33 students worked with their career center, compared with 13% in Spring 2025. Students valued their mentors, and some asked for a longer program or follow-up meetings. The report says the program lands best when students are actively job hunting, and that is why we released [[Career Ascent]].
+
+### What are you testing?
+Whether trained mentors deliver better circles, whether students can find help when they search, on their own, and whether students can run a circle on their own using the course and tools. If a test fails, we will say so and change the plan.
+
+## Student support
+
+### How do students get help?
+[[Ask the Foundation]], the chat button on https://www.sujeeth.org and the portal, answers questions, reviews drafts, and plays a hiring manager. [[Career Compass]] lets Claude, ChatGPT, and other AI assistants answer career questions from the Foundation's material. Both are free.
+
+### Do students get books?
+Registered students can request free books on the portal.
+
+### How do we learn more?
+Contact the Foundation to discuss fit and next steps. See https://www.sujeeth.org/partner.
