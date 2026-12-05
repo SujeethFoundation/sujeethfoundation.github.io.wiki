@@ -75,7 +75,7 @@ Whether trained mentors deliver better circles, whether students can find help w
 [[Ask the Foundation]], the chat button on https://www.sujeeth.org and the portal, answers questions, reviews drafts, and plays a hiring manager. [[Career Compass]] lets Claude, ChatGPT, and other AI assistants answer career questions from the Foundation's material. Both are free.
 
 ### Do students get books?
-Registered students can request free books on the portal.
+Registered students can request free [[books]] on the portal.
 
 ### How do we learn more?
 Contact the Foundation to discuss fit and next steps. See https://www.sujeeth.org/partner.
