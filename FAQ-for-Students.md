@@ -101,7 +101,7 @@ Keep the facts consistent. Aim the profile at the roles and people you want to r
 ### How do I start if I don't know anyone in my field?
 Find people whose work interests you, learn what they do, and engage with their work. YouSpot, used in Career Ascent, helps you organize this.
 
-### What does "[[Work Out Loud]]" mean?
+### What does "Work Out Loud" mean?
 Share what you're working on and learning so others can follow and join in. Start by giving, not asking.
 
 ### How do I reach out to a professional?
@@ -153,4 +153,4 @@ More at https://topics.sujeeth.org/testimonials. These are individual experience
 The onboarding survey gives us a baseline and the feedback or exit survey shows whether the program worked. We use them to decide what to change. Any results we publish come from them.
 
 ### Who do I contact with a question?
-Ask [[Ask the Foundation]] first. If you're in a circle, ask your mentor or facilitator. You can also use the Foundation's discussion board on GitHub.
+Ask [[Ask the Foundation]] first. If you're in a circle, ask your mentor or facilitator. You can also use the Foundation's [discussion board](https://go.sujeeth.org/discussion) on GitHub.
