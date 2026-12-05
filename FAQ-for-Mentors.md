@@ -1,77 +1,100 @@
-## General Program Info
+# Mentor FAQ
 
-### Q: What is the Career Circle Program?
-A: It’s a 6-week virtual program that helps students grow personally and professionally by developing job search skills. Each week, students engage in guided group discussions, videos, and exercises focused on topics like resumes, interviews, networking, and negotiations.  To learn more check out the [[Program Overview:]]
+## The Foundation and your role
 
-### Q: Who is the program for?
-A: Students, especially those starting to explore internships or their first full-time job. 
+### What is the Foundation trying to do?
+End underemployment for college graduates. Students leave school with a degree and no clear way to turn it into a job. Mentors who have made that jump know how it works. We connect the two.
 
-### Q: What happens each week?
-A: Each session lasts one hour and includes group discussions, reflection exercises, videos, and practical skills. Each week focuses on a different theme, like self-assessment, job applications, and follow-up strategies.
+### What does a mentor do?
+You host a Career Circle: one mentor, up to six students, one hour a week for six weeks. Your job has three parts. You host the conversation, you ask questions, and you tell a short story from your own career when a student says something it answers.
 
-### Q: Who can volunteer with the Sujeeth Foundation?
-A: Volunteers are professional with 10 years of work experience, have a validated LinkedIn profile, and a commitment to mentorship.  You can apply to volunteer at: https://portal.sujeeth.org/volunteer. 
+### Do I present the material?
+No. The weekly material goes to students ahead of time as a Sway, with a video and reflection questions. The hour is for conversation. If you find yourself explaining the video, you're presenting. If you're telling what happened to you or asking what happened to them, you're mentoring.
 
-### Q: How can I donate to the Sujeeth Foundation?
-A: Anyone can donate to the Sujeeth Foundation at the foundations [GoFundMe page](https://go.sujeeth.org/give)
+### Why would students join a circle when they can take an online course?
+They can get content anywhere. What a course can't give them is someone who has done the work they want to do and can say how it really went.
 
-### Q: Who are Sujeeth Foundation Partners?
-A: The Sujeeth Foundation partners with accredited non-profit institutions, colleges, and universities.  You can find out more about partnering with the Sujeeth Foundation at https://www.sujeeth.org/partner.
+### Will I grade students?
+No. You give guidance and feedback from your experience.
 
----
+### Do I need to impress the students?
+No. Be genuine, share what happened, and help them think.
 
-## Working with Students
+## Volunteering
 
-### Q: Who are the students?
-A: These are college students. They are seeking support, guidance, and mentorship to help them navigate their career journeys.
+### Who can volunteer as a mentor?
+Professionals with at least 10 years of work experience, a validated LinkedIn profile, and a commitment to mentorship. Apply at https://portal.sujeeth.org/volunteer.
 
-### Q: Can I reach out to students outside of the sessions?
-A: We encourage mentors to connect with students on LinkedIn or through the program’s group discussions. 
+### How much time does it take?
+Six weekly sessions of about an hour, plus about 15 minutes of preparation before each one.
 
-### Q: Do I need to impress the students?
-A: Not at all. It’s about creating a supportive and learning-focused environment. The goal is to be genuine, share your experiences, and help them with their career development.
+### What do I get to prepare me?
+The Mentor Handbook, a free online course with three short sections, each with one video and one activity. It covers what the job is, how to run the hour and where it gets hard, and where to click on the portal.
 
----
+### Are there other ways to volunteer?
+Mentoring is the main one. There are limited roles managing school relationships, the volunteer community, donor engagement, or social media. Ask the program facilitators.
 
-## Session Logistics
+## How [[Career Circles]] work now
 
-### Q: How do I join the sessions?
-A: After signing up, you’ll receive Teams links and calendar invites for each session. Make sure to show up on time and engage in the discussions.
+### How are circles formed?
+[[Career Circles]] currently run as an opt-in club at partner schools. Students choose to take part, so groups are often smaller than six. A student who wants a circle but isn't in a club is pointed to [[Career Ascent]].
 
-### Q: What if I miss a session?
-A: It’s important to attend as much as possible. If you my miss a session, please submit a [coverage request](https://portal.sujeeth.org/circle/coverage) so we can try to get you a substitute.  Above all communicate!  Reach out to the program facilitators for updates.
+### What is the Foundation adding?
+A self-paced online course, [[Career Ascent]], for students who want to start on their own. We found that the program is worth the most when a student is actively job hunting, and a course can meet a student at that moment. See "How [[Career Ascent]] fits" below.
 
-### Q: Do I need to prepare anything before the sessions?
-A: Yes! All of our material is published and available to review before the session, such as videos or reflection questions. This helps you contribute more effectively to the discussion.  Check out [[Program Overview:]] for more information.
+### Where will I meet my circle?
+On Microsoft Teams. Your circle's page on the portal, https://portal.sujeeth.org/circle, has the Teams link, the day and time, your members, and Shared Notes.
 
----
+## Before and during sessions
 
-## During the Sessions
+### What do I prepare?
+Open that week's Sway, watch the video, and read the reflection questions. Pick two questions and decide which story of yours you might tell. The handbook shows how to do this in about 15 minutes.
 
-### Q: How can I best support the students?
-A: Encourage open communication, share personal stories, and provide constructive feedback. Be empathetic to their challenges and create a comfortable space for them to ask questions.
+### What should students leave each week with?
+Week 1: one real thing told to the group and a coat of arms. Week 2: one role or company to test. Week 3: a base resume and a one-sentence reason for the job they want. Week 4: one named person and one small thing to do for them. Week 5: one STAR story told out loud. Week 6: a note to send and a way to learn from a silence or a no.
 
-### Q: What should I do if a student seems unsure or nervous?
-A: Be patient and understanding. It’s normal for students to feel nervous in new environments. Offer reassurance and encourage them to share their thoughts when they feel ready.
+### What should I know about the students before week one?
+The student details page on the portal shows contact information and survey responses. Read them to prepare, not to quiz anyone. Use contact information for the circle only.
 
-### Q: Will I be expected to grade or evaluate the students?
-A: No, you won’t grade or formally evaluate students. Your role is to offer mentorship and guidance, sharing feedback and insights based on your experience.
+### A student seems unsure or nervous. What do I do?
+Be patient. Offer encouragement and let them speak when they're ready. Share your own uncertain moments first. It makes it easier for them to follow.
 
----
+### What are the common problems?
+Students who don't think they're unique, students who won't get specific, and students who dislike networking. The handbook covers each. For narrow choices, frame a target as an experiment. For networking, start with giving, not asking.
 
-## Making the Most of the Program
+### Can I contact students outside sessions?
+Yes. Connect on LinkedIn or through the group discussion. Use contact information for the circle only.
 
-### Q: How can I make the most of this mentorship experience?
-A: Engage in the discussions, share relevant experiences, ask questions that prompt critical thinking, and be available for follow-up outside the sessions if needed. Mentorship is about creating a lasting impact, even if it’s just one small piece of advice.
+### What if I miss a session?
+Submit a coverage request at https://portal.sujeeth.org/circle/coverage as soon as you know, and tell the program facilitators. A substitute isn't guaranteed.
 
-### Q: How do I ensure that the students feel supported throughout the program?
-A: Be consistent and available. Check in with students outside the sessions, offer encouragement, and help them set actionable goals. Show them that you care about their growth, not just the program.
+### Do students take surveys?
+Yes. An onboarding survey at the start and a feedback survey at the end. Ask for the first in week one and the second in week six.
 
-### Q: What are ways I can volunteer for the Sujeeth Foundation?
-A: Being a mentor is the primary that people volunteer with the Foundation.  In addition, there are limited opportunities to manage school relationships, the volunteer community, donor engagement, or the foundation's overall social media strategy.   Reach out to the program facilitators for more information.
+## What students said in Fall 2026
 
----
+### What did students say about their mentors?
+In the Fall 2026 end-of-program survey, students praised what their mentors said and did. One wrote that their mentor taught them "to make big things seem smaller." Two asked for a longer program or meetings after week 6, which is another reason to tell students how to stay in touch. See https://topics.sujeeth.org/testimonials.
 
-## Still Have Questions?
-Ask them on the [discussion board](https://github.com/SujeethFoundation/sujeethfoundation.github.io/discussions). We’re here to support you in making the most of your mentoring experience.
+### What did they ask us to change?
+One student asked for mentors to explain the material and for fewer videos. One said the weekly preparation was a lot on a full schedule. One asked for discussions matched to where each student is in their career. Your stories and questions matter more than the video. Share, don't present.
 
+### Why did attendance fall?
+Attendance on recorded calls peaked at 16 or more students in mid-October and fell to 4 in early November. We don't know the cause yet. Full report: https://topics.sujeeth.org/impact.
+
+## Tools and your story
+
+### What is [[Ask the Foundation]]?
+The chat button at the bottom right of sujeeth.org and the portal. It finds the week's agenda and links, and suggests questions and exercises. You can use it when you prepare.
+
+### What is the Career Success Stories survey?
+A short survey about your path at https://go.sujeeth.org/story. We write an article from your answers, and nothing is published until you approve it. It lets future students meet you before they join.
+
+### How [[Career Ascent]] fits
+[[Career Ascent]] is the self-paced online course for students. It is live, and anyone can sign up. Some of your students may take it before or alongside a circle. It has no mentor assigned, so a circle is where a student gets what a course can't. Students who start with [[Career Ascent]] can add a circle later. How that works is still being built, and Spring 2027 is [[Career Ascent]] only.
+
+### Where do I ask questions?
+The program facilitators, or the [discussion board](https://go.sujeeth.org/discussion) on GitHub.
+
+### How can I give back in other ways?
+Donate at https://go.sujeeth.org/give. Send us what worked and what didn't. Tell a friend who is job hunting now.
