@@ -3,29 +3,29 @@
 ### What does the Foundation offer students?
 Two ways to learn the job search, and a few tools that work with either.
 
-[[Career Ascent]] is a self-paced online course. You work through it on your schedule, with no group and no assigned mentor. Career Circles are six weekly sessions with a small group and one working professional as your mentor. Both cover the same ground: finding a direction, building a resume and LinkedIn profile, networking, interviewing, and following up.
+[[Career Ascent]] is a self-paced online course. You work through it on your schedule, with no group and no assigned mentor. [[Career Circles]] are six weekly sessions with a small group and one working professional as your mentor. Both cover the same ground: finding a direction, building a resume and LinkedIn profile, networking, interviewing, and following up.
 
-You can take Career Ascent without joining a circle. You can join a circle without taking Career Ascent. Many students will want both.
+You can take [[Career Ascent]] without joining a circle. You can join a circle without taking Career Ascent. Many students will want both.
 
 ### Which one should I start with?
-If you are job hunting now and want to move at your own speed, start with Career Ascent. If you want a group and a mentor for six weeks, join a circle if your school runs one. If your school doesn't have a club, start with Career Ascent. It's open to any student.
+If you are job hunting now and want to move at your own speed, start with [[Career Ascent]]. If you want a group and a mentor for six weeks, join a circle if your school runs one. If your school doesn't have a club, start with Career Ascent. It's open to any student.
 
 ### Who is this for?
 College students, especially those looking for an internship or a first full-time job. You don't need a plan yet. Finding one is the point.
 
 ### Does it cost anything?
-Career Ascent is a one-time payment, and you keep access to the material afterward. The current price is on the portal. Career Circles are funded by partner schools and donors, so students don't pay to join. Books, Ask the Foundation, and Career Compass are free.
+[[Career Ascent]] is a one-time payment, and you keep access to the material afterward. The current price is on the portal. [[Career Circles]] are funded by partner schools and donors, so students don't pay to join. Books, Ask the Foundation, and Career Compass are free.
 
 ### Where do I find everything?
-At the Sujeeth Foundation Portal, portal.sujeeth.org. Base Camp is the page that launches Career Circles and Career Ascent. The Foundation's wiki and sujeeth.org hold the written material.
+At the Sujeeth Foundation Portal, https://portal.sujeeth.org. Base Camp is the page that launches [[Career Circles]] and [[Career Ascent]]. The Foundation's wiki and sujeeth.org hold the written material.
 
-## Career Ascent
+## [[Career Ascent]]
 
-### What is Career Ascent?
+### What is [[Career Ascent]]?
 A self-paced online course with six sections: Introduction, Find Your Direction, Show Your Value, Build Your Network, Apply and Interview, and Follow Through. Each section opens with one video, then gives you activities. Most activities link to an outside tool and come with written instructions.
 
 ### How do I sign up?
-Career Ascent is live, and any student can sign up. Go to portal.sujeeth.org/ascent. After you pay, you complete a short onboarding survey (about 10 minutes) and start the course. If you already did a Career Circle, you still sign up for Career Ascent separately and complete its own onboarding.
+[[Career Ascent]] is live, and any student can sign up. Go to https://portal.sujeeth.org/ascent. After you pay, you complete a short onboarding survey (about 10 minutes) and start the course. If you already did a Career Circle, you still sign up for Career Ascent separately and complete its own onboarding.
 
 ### How long does it take?
 It is your pace. Start, stop, and come back. There are no weekly deadlines.
@@ -40,12 +40,12 @@ Yes. Complete 80 percent of the activities and the exit survey, then claim a Car
 Activity and course completions expire after a year, so you can redo them the next time you job hunt. Your access to the material does not expire. Onboarding is permanent. You can also unmark an activity you marked complete.
 
 ### Who gives me feedback if there's no mentor?
-Ask the Foundation. It is the chat button at the bottom right of the page. It reviews your resume and LinkedIn profile, gives feedback on drafts, and will play the interviewer so you can practice your STAR story.
+[[Ask the Foundation]]. It is the chat button at the bottom right of the page. It reviews your resume and LinkedIn profile, gives feedback on drafts, and will play the interviewer so you can practice your STAR story.
 
 ### Do I need to buy tools?
 The course recommends TealHQ for building your base resume. YouSpot is free, but you set up your own account. Check each activity for the tool it uses.
 
-## Career Circles
+## [[Career Circles]]
 
 ### What is a Career Circle?
 One mentor and a small group of students, meeting once a week for six weeks. Groups hold up to six students and are often smaller. Each session lasts about an hour, runs on Microsoft Teams, and is not graded.
@@ -54,7 +54,7 @@ One mentor and a small group of students, meeting once a week for six weeks. Gro
 Through your school's Career Circle club. Circles currently run as an opt-in club at partner schools, so you join by joining the club. Ask your campus club or your career center.
 
 ### I want to join a circle, but my school doesn't have a club. What do I do?
-Start with Career Ascent at portal.sujeeth.org/ascent. There is no sign-up page for circles outside a club, and Career Ascent covers the same ground at your own pace. It's open to any student. If you want a mentor after that, tell the Foundation. Adding a circle to Career Ascent is something we're still building, so we can't promise a spot yet.
+Start with [[Career Ascent]] at https://portal.sujeeth.org/ascent. There is no sign-up page for circles outside a club, and [[Career Ascent]] covers the same ground at your own pace. It's open to any student. If you want a mentor after that, tell the Foundation. Adding a circle to [[Career Ascent]] is something we're still building, so we can't promise a spot yet.
 
 ### What happens in a session?
 The weekly material goes out ahead of time as a Sway, a page with a video, reflection questions, and the week's purpose. You look at it before the session. The hour is for conversation. Your mentor will share stories from their own career and ask you questions. They won't present the material.
@@ -101,7 +101,7 @@ Keep the facts consistent. Aim the profile at the roles and people you want to r
 ### How do I start if I don't know anyone in my field?
 Find people whose work interests you, learn what they do, and engage with their work. YouSpot, used in Career Ascent, helps you organize this.
 
-### What does "Work Out Loud" mean?
+### What does "[[Work Out Loud]]" mean?
 Share what you're working on and learning so others can follow and join in. Start by giving, not asking.
 
 ### How do I reach out to a professional?
@@ -131,14 +131,14 @@ Stay in touch when you have something real to share. Show interest in their work
 
 ## Tools and help
 
-### What is Ask the Foundation?
+### What is [[Ask the Foundation]]?
 The chat assistant on sujeeth.org and the portal. It finds agendas, reviews drafts, and plays a hiring manager. It answers from what the Foundation has published.
 
-### What is Career Compass?
+### What is [[Career Compass]]?
 A free connection that lets Claude, ChatGPT, and other AI assistants answer career questions from the Foundation's site and wiki. No account needed. The setup steps are on the Career Compass wiki page.
 
 ### How do I get a free book?
-Registered students can request the books from the Foundation's reading list at portal.sujeeth.org/books.
+Registered students can request the books from the Foundation's reading list at https://portal.sujeeth.org/books.
 
 ### What have other students said?
 Students at a partner school wrote this in the Fall 2026 end-of-program survey:
@@ -147,10 +147,10 @@ Students at a partner school wrote this in the Fall 2026 end-of-program survey:
 
 "My mentor helped me understand how to research and grow my network, and I was able to get in contact with many people and grow closer to getting into interviews for roles I want."
 
-More at topics.sujeeth.org/testimonials. These are individual experiences, not a promise of any result.
+More at https://topics.sujeeth.org/testimonials. These are individual experiences, not a promise of any result.
 
 ### Why do you ask me to take surveys?
 The onboarding survey gives us a baseline and the feedback or exit survey shows whether the program worked. We use them to decide what to change. Any results we publish come from them.
 
 ### Who do I contact with a question?
-Ask Ask the Foundation first. If you're in a circle, ask your mentor or facilitator. You can also use the Foundation's discussion board on GitHub.
+Ask [[Ask the Foundation]] first. If you're in a circle, ask your mentor or facilitator. You can also use the Foundation's discussion board on GitHub.
