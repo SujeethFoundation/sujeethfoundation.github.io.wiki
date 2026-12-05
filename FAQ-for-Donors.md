@@ -2,70 +2,73 @@
 
 ## About the Foundation
 
-**What does the Foundation do?**  
-The Sujeeth Foundation helps college students prepare for their first jobs through Career Circles, professional mentorship, and career learning resources.
+### What does the Foundation do?
+We want to end underemployment for college graduates. We help students turn a degree into a job through mentorship and career learning.
 
-**What are Career Circles?**  
-Career Circles are six-week programs in which a mentor facilitates a small group of students. Topics cover steps in the job search, from self-assessment through interviews and follow-up. The Foundation provides the content, mentors facilitate, and students do the work.
+### What do you offer students?
+[[Career Circles]]: one mentor, a small group of students, one hour a week for six weeks. [[Career Ascent]]: a self-paced online course with a certificate, for students who want to move at their own speed. Career Compass and Ask the Foundation: free career guidance from the Foundation's material. Free books for registered students. Mentors have their own online course, the Mentor Handbook.
 
-**What happened in the 2025 program year?**  
-The Foundation ran a spring cohort, then did not run a fall cohort. Its 2025 annual report explains that an unplanned leave of absence prevented the planned fall activity and expansion. The report describes the spring program as successful, notes that the Foundation refreshed its content, and says it shifted to an on-demand model for books.
+### Why two paths?
+We learned that the program works best when a student is actively job hunting, and that students want a conversation with a working professional. Career Ascent lets a student start on their own, when they're ready, and add a mentor when they want one. Circles currently run as an opt-in club at partner schools.
 
-**What is the Foundation focused on next?**  
-The 2025 annual report described a plan to restart carefully, with trained mentors, a tested cohort, and a ready partner school. It outlined a Plan, Launch, and Learn process: coordinate with the school, onboard mentors and students, collect baseline information, gather feedback, measure outcomes, and publish an impact report. Ask the Foundation for its current plans.
+### What is the Foundation doing next?
+We are keeping the plan small on purpose. Career Circles run as an opt-in club at partner schools. Career Ascent is live, and any student can sign up. In Spring 2027 we plan to offer Career Ascent only, with no circles, to a large group of students at a partner school. The Fall 2027 plan depends on what Spring shows. We want to run one thing well and publish the results.
 
-## Student Impact
+### What are you testing?
+Whether trained mentors deliver better circles, whether students can find help at the moment they search, on their own, and whether students can run a circle on their own using the course and tools. If a test fails, we will say so and change the plan.
 
-**What changes does the Foundation hope to support for students?**  
-The Foundation’s impact materials describe goals such as stronger job-search confidence, greater clarity about career goals, and improved networking skills. Career Circles also covers practical steps such as resumes, interviews, and follow-up.
+## Student impact
 
-**What have students said about the program?**  
-In a published account of the Spring 2025 University of Missouri program, students described gaining confidence, developing a clearer job-search strategy, and feeling better prepared for interviews. One student also shared that advice to connect with people at companies of interest led to an interview. These are student-reported experiences, not a guarantee of a particular result for every participant.
+### How do you measure it?
+Students take an onboarding survey at the start and a feedback or exit survey at the end. We use them to decide what to change, and any results we publish come from them. For current numbers, see https://www.sujeeth.org.
 
-**How does the Foundation assess whether students benefit?**  
-The Foundation’s impact materials describe student feedback and program measures, while the annual report describes plans to collect feedback, measure outcomes, and publish impact reports. Donors can ask what measures are currently used, how results are collected, and what the latest findings show.
+### What did Fall 2026 show?
+Our most recent partner report, Fall 2026, covers 33 students who finished the onboarding survey. Six of them (18%) completed the end-of-program feedback survey, and we report both numbers. Six is too few to draw conclusions, so treat these results as directional.
 
-**How does feedback influence the program?**  
-The annual report describes changes made in response to experience and feedback. For example, the Foundation shifted from sending books to every student to making them available on demand. It also reports that mentors found a digital tool useful for session preparation, while an online mentor community was not adopted as hoped. The Foundation said it would use those lessons to improve future delivery.
+For those six students, resume confidence rose from 3.67 to 4.33. Networking and job-search confidence did not change, and storytelling ratings fell. They rated the program 7.83 out of 10 on average and gave a Net Promoter Score of 0. The six who finished started out more confident than the other 27, so these results likely overstate how the full group did.
 
-## Use of Donations and Financial Stewardship
+What we learned: attendance on recorded calls peaked at 16 or more students the week of Oct 16 and fell to 4 by the week of Nov 6. Students who were actively job hunting gave the most specific feedback, and 23 of the 33 graduate in December 2027 or later. Students valued their mentors, and some asked for a longer program or follow-up meetings. That is why we released Career Ascent, an on-demand version students can move through at their own pace.
 
-**How are donations used?**  
-The 2025 annual report says donations support the Foundation’s work with students and that future gifts were intended to fund program expansion. It includes a statement of activity, a statement of financial position, and a vendor expenditure summary.
+Full report: https://topics.sujeeth.org/impact.
 
-**What did the Foundation report about its 2025 finances?**  
-The report lists $2,205 in donations and $3,060.78 in total expenses for 2025, resulting in a net loss of $855.78. It reports $11,738.66 in bank assets at year-end and says the Foundation remained solvent and met its commitments.
+### What have students said?
+In the Fall 2026 end-of-program survey, one student wrote: "I'm now able to confidently reach out to recruiters, and now know the information to put on application forms that will make me stand out against other applicants." Another wrote that their mentor "helped me understand how to research and grow my network." More at https://topics.sujeeth.org/testimonials. These are student reports, not a promise of any result for every participant.
 
-**What kinds of expenses did the report show?**  
-The 2025 statement lists expenses including software and apps, books, marketing, legal fees, rent, merchant fees, and volunteer gifts. The vendor summary provides additional detail about where expenditures went.
+### How does feedback change the program?
+It already has. We stopped sending books to every student and made them available on request. Mentors found a digital tool useful for session preparation, and an online mentor community did not catch on as we hoped. The weekly material now goes to students ahead of time so sessions are conversations, and mentors share stories instead of presenting.
 
-**Does the Foundation publish its financial information?**  
-Yes. The annual report includes financial statements and a vendor-level expenditure summary. The Foundation says it publishes its financials so donors can see where money goes.
+## Use of donations
 
-**Can I direct my gift to a particular program or purpose?**  
-The annual report does not explain whether designated gifts are accepted or how they are handled. Ask the Foundation before giving if you want your gift used for a specific purpose.
+### How are donations used?
+They support our work with students. The 2025 annual report includes a statement of activity, a statement of financial position, and a vendor expenditure summary.
 
-**How does the Foundation decide where additional funding will go?**  
-The 2025 report said donations would support future program expansion. Ask the Foundation about its current funding priorities, how it budgets for program and operating costs, and how it will handle funds if plans change.
+### What did you report for 2025?
+$2,205 in donations and $3,060.78 in total expenses, a net loss of $855.78. Bank assets at year-end were $11,738.66, and the Foundation reported that it remained solvent and met its commitments.
 
-## Mentorship and Learning Resources
+### What kinds of expenses?
+Software and apps, books, marketing, legal fees, rent, merchant fees, and volunteer gifts. The vendor summary has the detail.
 
-**Who mentors students?**  
-The annual report describes professional volunteers who facilitate sessions and offer students guidance and feedback.
+### Does Career Ascent revenue replace donations?
+Career Ascent is a one-time payment per student. We have not shown that it covers its costs. We will report what we learn. Donations and partner funding remain how circles are paid for.
 
-**What support do mentors receive?**  
-The Foundation provides session content. Its annual report also describes a digital tool that helps mentors prepare, access session agendas, and respond to student questions during sessions.
+### Can I direct my gift to a program?
+The annual report does not say how designated gifts are handled. Ask us before you give.
 
-**What books and learning resources are available?**  
-The Foundation moved to an on-demand book model rather than sending books to every student. Ask which resources are currently offered and how students request them.
+## Mentors and resources
 
-## Giving Decision
+### Who mentors students?
+Professional volunteers with at least 10 years of experience. They share their own stories and ask questions. They don't grade students.
 
-**How can I decide whether the Foundation is the right place for my gift?**  
-Consider whether its mission fits your priorities, whether its approach to student support makes sense to you, and whether its published impact and financial information answers your questions. Compare those factors with the other organizations you are considering.
+### How are mentors supported?
+They take the Mentor Handbook, a free online course. They get each week's material, an agenda, and Ask the Foundation to help them prepare.
 
-**What should I ask before making a gift?**  
-You may want to ask for the latest program results, current plans, a breakdown of recent spending, the Foundation’s policy on designated gifts, and how it will report on the use and impact of your contribution.
+## Giving decision
 
-**Where can I get current information?**  
-The annual report covers the year ended December 31, 2025, and the impact materials include a Spring 2025 account from the University of Missouri program. For current program plans, giving options, and newer results, contact the Foundation or consult its latest published materials.
+### What should I ask before giving?
+Ask for the latest program results, current plans, a breakdown of recent spending, our policy on designated gifts, and how we will report on your gift's use and impact.
+
+### Where do I give?
+https://go.sujeeth.org/give.
+
+### Where can I find current information?
+https://www.sujeeth.org has current program numbers, and https://topics.sujeeth.org/impact has the impact reports. Contact the Foundation for newer plans and results.
